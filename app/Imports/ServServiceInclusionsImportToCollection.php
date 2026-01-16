@@ -5,7 +5,7 @@ namespace App\Imports;
 use Illuminate\Support\Collection;
 use Maatwebsite\Excel\Concerns\ToCollection;
 
-class ServiceInclusionsImport implements ToCollection
+class ServServiceInclusionsImportToCollection implements ToCollection
 {
     /**
     * @param Collection $collection

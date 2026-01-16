@@ -10,13 +10,18 @@ class ServiceInclusionSeeder extends Seeder
     /**
      * Run the database seeds.
      */
+
     public function run(): void
     {
-        ServiceInclusion::create([
-            'name' => 'Free Pickup',
-            'icon' => 'inc_icon1617263952_Fasttrack.png',
-            'isActive' => 'Y',
-            'isDeleted' => 'Y',
-        ]);
+        //delete all records;
+        ServiceInclusion::truncate();
+        
+        //insert datain service inclusion:
+        // ServiceInclusion::create([
+        //     'name' => 'Free Pickup',
+        //     'icon' => 'inc_icon1617263952_Fasttrack.png',
+        //     'isActive' => 'Y',
+        //     'isDeleted' => 'Y',
+        // ]);
     }
 }
